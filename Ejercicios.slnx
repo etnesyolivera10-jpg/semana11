@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ejercicio2/ejercicio2.csproj" Id="7e261a41-768f-4b25-bbee-aeea8082b578" />
+  <Project Path="ejercicio3/ejercicio3.csproj" Id="b96fdee5-4058-44bd-a9b1-df2a7bab8774" />
+  <Project Path="ejercicio5/ejercicio5.csproj" Id="3cc5245b-6920-482c-a539-727ef32f72da" />
+  <Project Path="ejercicio6/ejercicio6.csproj" Id="d709b0cb-13e4-477a-a213-b907d0491870" />
+  <Project Path="ejercicio7/ejercicio7.csproj" Id="67f39411-fe59-4489-8f92-2185e33744fa" />
+  <Project Path="Ejercicios/Ejercicios.csproj" Id="7d1d767f-c8c9-4401-9600-eb900e10cb50" />
+  <Project Path="ejericio4/ejericio4.csproj" Id="afd065c0-b1c8-47f6-8fd6-bf341c267dbb" />
+</Solution>
